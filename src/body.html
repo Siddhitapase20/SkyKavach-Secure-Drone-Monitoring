@@ -1,0 +1,288 @@
+<!-- ROLE SWITCH (demo only) -->
+<div class="login" id="login">
+  <form class="login-card" id="loginForm" autocomplete="off">
+    <div class="brand"><svg width="40" height="40" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2 30 7v9c0 8-5.6 13.6-13 16C9.6 29.6 4 24 4 16V7z" fill="none" stroke="#6cc7e6" stroke-width="2"/><circle cx="17" cy="16" r="6" fill="none" stroke="#6cc7e6" stroke-width="1.4"/><path d="M17 16 22 11" stroke="#e8b33a" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="16" r="1.6" fill="#6cc7e6"/></svg>
+      <div><h1>SkyKavach</h1><div class="site">Drone detection, threat assessment and evidence for critical infrastructure</div></div></div>
+    <label class="field">Your name<input id="loginName" required maxlength="40" placeholder="e.g. Ramesh Patil" value="Demo user"></label>
+    <div class="field" style="margin-top:12px">Role</div>
+    <div class="roles" id="roleCards" role="radiogroup" aria-label="Role">
+      <label class="rolecard"><input type="radio" name="role" value="Guard"><b>Guard</b><span>Monitor detections, view alerts, record incidents and decisions.</span></label>
+      <label class="rolecard"><input type="radio" name="role" value="Admin" checked><b>Admin</b><span>Everything a guard does, plus site zones, the authorised drone registry and settings.</span></label>
+    </div>
+    <button class="btn primary" type="submit" style="margin-top:14px;width:100%">Open dashboard</button>
+    <p class="muted" style="font-size:12px;margin:10px 0 0">Demo role switch, not secure authentication. Permissions are checked in the browser only.</p>
+  </form>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2 30 7v9c0 8-5.6 13.6-13 16C9.6 29.6 4 24 4 16V7z" fill="none" stroke="#6cc7e6" stroke-width="2"/><circle cx="17" cy="16" r="6" fill="none" stroke="#6cc7e6" stroke-width="1.4"/><path d="M17 16 22 11" stroke="#e8b33a" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="16" r="1.6" fill="#6cc7e6"/></svg>
+    <div><h1>SkyKavach</h1><div class="site" id="siteName">Site 7 · Water Treatment Plant</div></div>
+  </div>
+  <div class="statusgroup">
+    <span class="src-badge" id="srcBadge" title="Where detections come from">INPUT: SIMULATION</span>
+    <span class="clock" id="clock" title="Simulation clock">Day 1 · 22:40:00</span>
+    <span class="pill lv-LOW" id="sitePill" title="Highest current threat level on site"><span class="dot"></span><span>CLEAR</span></span>
+    <button class="btn small" id="voiceChip" title="Spoken alerts: open Settings" aria-pressed="false">🔇 Voice off</button>
+    <button class="btn small primary" id="demoBtn" data-perm="demo.control">▶ Guided demo</button>
+    <details class="menu" id="settingsMenu">
+      <summary class="btn small">Settings</summary>
+      <div class="menu-body">
+        <div class="eyebrow">Alert language (text and voice)</div>
+        <div class="seg" role="group" aria-label="Language" id="langSeg" data-noi18n>
+          <button data-lang="mr">मराठी</button><button data-lang="hi">हिंदी</button><button data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <div class="eyebrow" style="margin-top:10px">Spoken alerts</div>
+        <select class="compact" id="voiceMode" aria-label="Spoken alerts"><option value="off">Off</option><option value="high">High-priority alerts</option><option value="all">All alerts</option></select>
+        <select class="compact" id="voiceSel" aria-label="Voice" style="margin-top:6px;width:100%"><option value="">Voice: automatic</option></select>
+        <div class="row" style="margin-top:6px"><button class="btn small" id="testVoiceBtn">Test voice</button><button class="btn small" id="soundBtn" aria-pressed="false">🔈 Tone off</button></div>
+        <p class="muted small" id="voiceNote" style="margin:6px 0 0">Spoken alerts are off.</p>
+      </div>
+    </details>
+    <button class="btn small userchip" id="userChip" title="Switch role"><span id="userName">—</span> · <b id="userRole">—</b></button>
+  </div>
+</header>
+<nav class="tabs" role="tablist" id="tabs">
+  <button role="tab" data-view="dashboard" aria-selected="true">Dashboard</button>
+  <button role="tab" data-view="detection">Drone Detection &amp; Tracking</button>
+  <button role="tab" data-view="threat">Threat Intelligence</button>
+  <button role="tab" data-view="twin">Site Digital Twin</button>
+  <button role="tab" data-view="secure">Secure Drone Identity</button>
+  <button role="tab" data-view="integrity">Integrity &amp; Spoofing</button>
+  <button role="tab" data-view="incidents">Incidents &amp; Evidence</button>
+</nav>
+<main>
+  <div class="democap" id="demoCaption" hidden></div>
+  <div class="banner" id="attackBanner" hidden>⚠ SENSORS OFFLINE — <span id="attackText"></span></div>
+
+  <!-- DASHBOARD -->
+  <section class="view" id="view-dashboard">
+    <div class="simnote"><b>Prototype · simulation input</b> Drone observations come from scripted scenarios. No video detector, camera stream or acoustic hardware is connected. SkyKavach detects, assesses and alerts; it never jams, spoofs or disables a drone.</div>
+    <div class="ov-tiles">
+      <div class="card tile" id="ovStatus"></div>
+      <div class="card tile" id="ovTracks"></div>
+      <div class="card tile" id="ovThreat"></div>
+      <div class="card tile" id="ovSensors"></div>
+      <div class="card tile" id="ovSecure"></div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <header><h2>Recent important alerts</h2><button class="btn small" data-goto="detection">Live detections →</button></header>
+        <div class="feed" id="ovAlerts"></div>
+      </div>
+      <div class="card">
+        <header><h2>Recent incidents</h2><button class="btn small" data-goto="incidents">All incidents →</button></header>
+        <div class="tablewrap"><table><thead><tr><th>Incident</th><th>Time</th><th>Zone</th><th>Threat</th><th>Decision</th></tr></thead><tbody id="ovIncidents"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 1: DRONE DETECTION & TRACKING -->
+  <section class="view" id="view-detection" hidden>
+    <div class="card">
+      <header><h2>Detection pipeline</h2><span class="muted small">integration status of each stage</span></header>
+      <ol class="pipe" id="pipeline"></ol>
+      <div class="row" style="margin-top:10px">
+        <span class="muted small">Input</span>
+        <div class="seg" role="group" aria-label="Input source" id="inputMode"></div>
+        <span class="muted small" id="inputNote"></span>
+      </div>
+    </div>
+    <div class="grid-live">
+      <div class="col">
+        <div class="card">
+          <header><h2>Camera 1 · north sky <span class="src-badge small-badge">SIMULATED VIEW</span></h2><span class="muted small">image coordinates (pixels) · ground blurred</span></header>
+          <div class="cam"><canvas id="camView" width="320" height="180"></canvas><div class="osd" id="camOsd">CAM-1 · SIM</div><div class="osd2" id="camOsd2"></div></div>
+          <p class="note">Boxes, classes and confidence here come from the simulation, drawn by projecting the scripted path into the camera. They are not output of a detector. A real detector would supply the same fields (box, class, confidence, track ID).</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <header><h2>Tracked objects</h2><span class="muted small">click a drone for its threat details</span></header>
+          <div class="tablewrap"><table><thead><tr><th>Track</th><th>Class</th><th class="num">Conf.</th><th>Image (px)</th><th>Site (≈ m)</th><th>Behaviour</th><th>Threat</th></tr></thead><tbody id="trackTable"></tbody></table></div>
+          <p class="note">Image position is what a camera measures. Site position is the simulation's ground truth; with real video it needs a range from a second sensor.</p>
+        </div>
+        <div class="card">
+          <header><h2>Demo scenarios <span class="src-badge small-badge">SIMULATION</span></h2>
+            <div class="seg" role="group" aria-label="Simulation speed" id="speedSeg" data-perm="demo.control"><button id="playBtn" aria-label="Pause">❚❚</button><button data-speed="1" aria-pressed="true">1×</button><button data-speed="4">4×</button></div></header>
+          <div class="scen" id="scenarios"></div>
+          <div class="scenbar" id="scenInfo" hidden></div>
+        </div>
+        <div class="card">
+          <header><h3>Alerts</h3></header>
+          <div class="feed" id="feed"><p class="muted">Quiet sky.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 2: THREAT INTELLIGENCE -->
+  <section class="view" id="view-threat" hidden>
+    <div class="grid-live">
+      <div class="col">
+        <div class="card">
+          <header><h2>TISE 2.0 threat assessment</h2><span class="muted small">select a drone</span></header>
+          <div class="trackchips" id="trackSel"></div>
+          <div id="intelBody"><p class="muted">No drone observed yet. Run a scenario from Drone Detection &amp; Tracking.</p></div>
+          <div class="eyebrow" style="margin-top:10px">Threat score over time <span class="faint" style="text-transform:none;letter-spacing:0">· MEDIUM ≥ 0.30 · HIGH ≥ 0.60 (prototype thresholds)</span></div>
+          <canvas id="chart" class="chart" width="700" height="150"></canvas>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <header><h3>Authorised Drone Registry</h3><span class="muted small">demo entries · stored in this browser</span></header>
+          <div class="tablewrap"><table><thead><tr><th>ID · drone</th><th>Operator · purpose</th><th>Zone</th><th>When</th><th>Status</th><th></th></tr></thead><tbody id="regList"></tbody></table></div>
+          <details class="subform" id="regFormBox" data-roles="Admin">
+            <summary class="btn small">+ Add approved flight</summary>
+            <div class="formgrid" style="margin-top:8px">
+              <label class="field">Drone / registration ID<input id="rDrone" maxlength="40" placeholder="e.g. UA-0001234"></label>
+              <label class="field">Operator or organisation<input id="rOp" maxlength="60"></label>
+              <label class="field">Flight purpose<input id="rPurpose" maxlength="60" placeholder="e.g. roof inspection"></label>
+              <label class="field">Approved zone<select id="rZone"></select></label>
+              <label class="field">Valid date<input id="rDate" type="date"></label>
+              <label class="field">Start (HH:MM)<input id="rFrom" type="time" value="22:30"></label>
+              <label class="field">End (HH:MM)<input id="rTo" type="time" value="23:30"></label>
+              <label class="field">Approval status<select id="rStatus"><option>Approved</option><option>Pending</option><option>Revoked</option></select></label>
+            </div>
+            <div class="row" style="margin-top:8px"><button class="btn small primary" id="rAdd" data-perm="registry.edit">Save entry</button><span class="bad small" id="rErr"></span></div>
+          </details>
+          <div class="row" style="margin-top:8px"><button class="btn small" id="rExport">Export registry JSON</button><label class="btn small" data-roles="Admin">Import registry JSON<input type="file" id="rImport" accept=".json,application/json" hidden></label></div>
+          <p class="note">A camera cannot read a drone's registration. SkyKavach suggests a possible match from place and time; a person confirms it. AUTHORISED = matches an active approval. UNAUTHORISED = an approval exists but this flight breaks its zone, date, time or status. UNVERIFIED = no approval on record, which does not mean hostile.</p>
+        </div>
+        <div class="card">
+          <header><h3>Repeat suspicious observations</h3></header>
+          <p class="muted small" style="margin:0 0 8px">Unapproved visits are compared by arrival direction, hour, behaviour, zone and size. Three similar visits within 7 days raise a review alert. Similarity is <b>not proof</b> that the same physical drone returned.</p>
+          <div class="tablewrap"><table><thead><tr><th>Day</th><th>Time</th><th>From</th><th>Behaviour</th><th>Zone</th><th>Match</th></tr></thead><tbody id="visitTable"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 3: SITE DIGITAL TWIN -->
+  <section class="view" id="view-twin" hidden>
+    <div class="grid-live">
+      <div class="card">
+        <header><h2>Site Digital Twin</h2><span class="muted small" id="twinNote">Demo layout · fictional site · approximate metres</span></header>
+        <div class="row twin-tools" data-roles="Admin">
+          <div class="seg" role="group" aria-label="Map mode" id="twinMode"><button data-mode="select" aria-pressed="true">Select / edit</button><button data-mode="draw">+ Draw zone</button></div>
+          <button class="btn small" id="twinBoundary">Edit site boundary</button>
+          <button class="btn small primary" id="twinFinish" hidden>Finish zone</button>
+          <button class="btn small" id="twinCancel" hidden>Cancel</button>
+        </div>
+        <p class="muted small" id="twinHint" style="margin:0 0 8px">Click a zone to see it. Drones and their tracks are shown relative to the zones.</p>
+        <div class="twinwrap"><svg id="twinSvg" viewBox="0 0 480 300" role="img" aria-label="Site digital twin: zones, alert boundaries, sensors and drone tracks"></svg></div>
+        <div class="maplegend">
+          <span><i class="lg lg-restricted"></i>Restricted</span><span><i class="lg lg-infrastructure"></i>Sensitive</span><span><i class="lg lg-public"></i>Public</span>
+          <span><i style="background:var(--high)"></i>Criticality 3</span><span><i style="background:var(--med)"></i>2</span><span><i style="background:var(--low)"></i>1</span>
+          <span><i class="lg lg-buffer"></i>Alert boundary</span><span><i class="lg lg-cam"></i>Camera / sensor (Online · <span class="bad">Offline</span>)</span>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card" id="zoneForm">
+          <header><h3>Zone details</h3></header>
+          <p class="muted" id="zoneFormHint">Pick a zone on the map or in the list.</p>
+          <div class="formgrid" id="zoneFields" hidden>
+            <label class="field">Name (English)<input id="zNameEn" maxlength="40" data-perm="zone.edit"></label>
+            <label class="field">नाव (मराठी)<input id="zNameMr" maxlength="40" data-perm="zone.edit"></label>
+            <label class="field">Zone type<select id="zType" data-perm="zone.edit"><option value="restricted">Restricted</option><option value="infrastructure">Sensitive</option><option value="public">Public</option></select></label>
+            <label class="field">Criticality<select id="zC" data-perm="zone.edit"><option value="3">3 · critical</option><option value="2">2 · important</option><option value="1">1 · low</option></select></label>
+            <label class="field">Alert boundary <span class="mono" id="zBufV">30 m</span><input type="range" id="zBuf" min="5" max="80" step="5" value="30" data-perm="zone.edit"></label>
+          </div>
+          <div class="row" style="margin-top:8px" id="zoneActions" hidden><button class="btn primary small" id="zSave" data-perm="zone.edit">Save zone</button><button class="btn small danger" id="zDelete" data-perm="zone.edit">Delete zone</button><button class="btn small" id="zCancel">Close</button></div>
+        </div>
+        <div class="card"><header><h3>Zones</h3></header><div class="tablewrap"><table><thead><tr><th>Zone</th><th>Type</th><th class="num">Crit.</th><th class="num">Alert boundary</th></tr></thead><tbody id="zoneList"></tbody></table></div></div>
+        <div class="card">
+          <header><h3>Cameras and sensors <span class="src-badge small-badge">SIMULATED</span></h3></header>
+          <div class="tablewrap"><table><thead><tr><th>Sensor</th><th>Status</th><th data-roles="Admin">Failure test</th></tr></thead><tbody id="sensorTable"></tbody></table></div>
+          <p class="note">One sensor offline raises a sensor alert. Two offline within 30 s raise a high-priority "multiple sensors offline" alert. The checks run on simulated camera pixels and microphone levels.</p>
+        </div>
+        <div class="card">
+          <header><h3>Site</h3></header>
+          <label class="field">Site name<input id="siteInput" maxlength="60" data-perm="zone.edit"></label>
+          <p class="muted small" style="margin:8px 0">Zones, boundary, registry and incidents are saved in this browser automatically.</p>
+          <div class="row"><button class="btn small" id="siteExport">Export site JSON</button><label class="btn small" data-roles="Admin">Import site JSON<input type="file" id="siteImport" accept=".json,application/json" hidden></label><button class="btn small danger" id="siteReset" data-perm="zone.edit">Restore demo site</button></div>
+          <p class="muted small" id="siteSavedAt"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- v5.2: SECURE DRONE IDENTITY -->
+  <section class="view" id="view-secure" hidden>
+    <div class="simnote"><b>Simulated beacon link</b> No real drone radio is connected. Each demo drone's ECDSA P-256 key pair is created in this browser; the private key is non-extractable and held only by the simulated drone signer. Only the public key is registered. UINs are demo identifiers, not checked with DGCA.</div>
+    <div class="card"><header><h2>Secure Drone Identity</h2><span class="muted small">signed identity beacons · registry public keys</span></header>
+      <div class="kpis" id="secKpis"></div>
+    </div>
+    <div class="grid-live">
+      <div class="col">
+        <div class="card">
+          <header><h3>Demonstration scenarios</h3><span class="muted small">run the real verification and detection logic</span></header>
+          <div class="scen sec-scen" id="secScenarios"></div>
+        </div>
+        <div class="card">
+          <header><h3>Drone identity registry</h3><span class="muted small">beacon-equipped drones</span></header>
+          <div class="tablewrap"><table><thead><tr><th>Drone ID</th><th>UIN</th><th>Operator</th><th>Zone</th><th>Identity status</th><th>Last beacon</th></tr></thead><tbody id="secTable"></tbody></table></div>
+          <div class="row" style="margin-top:10px"><select class="compact" id="secDroneSel" aria-label="Drone"></select>
+            <button class="btn small" id="secRegister" data-perm="identity.manage">Register Demo Drone</button>
+            <button class="btn small" id="secKeys" data-perm="identity.manage">Generate Identity Keys</button>
+            <button class="btn small primary" id="secStart" data-perm="demo.control">Start Beacon Simulation</button>
+            <button class="btn small" id="secStop" data-perm="demo.control">Stop Beacon Simulation</button>
+            <button class="btn small" id="secVerify" data-perm="evidence.verify">Verify Beacon</button>
+            <button class="btn small danger" id="secRevoke" data-perm="identity.manage">Revoke Demo Identity</button></div>
+          <p class="note">A valid signature proves the beacon was signed with the registered key. It does not prove the GPS position inside it is true: see Integrity &amp; Spoofing. An invalid signature is a security anomaly to investigate, not proof of hostile intent.</p>
+        </div>
+        <div class="card"><header><h3>Beacon log</h3><span class="muted small">selected drone, newest first</span></header>
+          <div class="tablewrap" style="max-height:340px;overflow-y:auto"><table><thead><tr><th>Time</th><th>Seq</th><th>Source</th><th>Result</th></tr></thead><tbody id="secLog"></tbody></table></div></div>
+      </div>
+      <div class="col">
+        <div class="card"><header><h3>Selected drone</h3></header><div id="secDetail"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- v5.2: DRONE INTEGRITY & SPOOFING MONITOR -->
+  <section class="view" id="view-integrity" hidden>
+    <div class="simnote"><b>Identity authenticity ≠ flight trustworthiness</b> A drone can have a valid signature and still report a false GPS position. SkyKavach compares reported GPS with an independent position, checks movement, geofences and replays, and never confirms spoofing from a single mismatch. The independent position here is a <b>SIMULATED</b> camera-derived position.</div>
+    <div class="card"><header><h2>Drone Integrity &amp; Spoofing Monitor</h2><span id="igCalib"></span></header>
+      <div class="tablewrap"><table class="igtable"><thead><tr><th>Drone ID</th><th>Identity</th><th>Reported GPS</th><th>Independent position</th><th class="num">Discrepancy</th><th class="num">Speed</th><th>Geofence</th><th>Replay</th><th>Indicators</th><th>Integrity</th><th>Last verified</th></tr></thead><tbody id="igTable"></tbody></table></div>
+    </div>
+    <div class="grid-live">
+      <div class="col"><div class="card"><header><h3>Integrity assessment</h3><span class="muted small">select a drone in the table</span></header><div id="igDetail"></div></div></div>
+      <div class="col">
+        <div class="card"><header><h3>Security event timeline</h3></header><div class="feed" id="igEvents"></div></div>
+        <div class="card"><header><h3>Detection settings</h3><span class="muted small">Admin · configurable tolerances</span></header>
+          <div class="formgrid" id="igCfg"></div>
+          <p class="note">Tolerance = max discrepancy + k × √(GPS σ² + camera σ²). A mismatch must repeat for the set number of beacons. Observations below the confidence limit are marked uncertain and are not counted.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 4: INCIDENTS & EVIDENCE -->
+  <section class="view" id="view-incidents" hidden>
+    <div class="workflow" aria-label="Incident workflow"><span>Detection</span><span>Threat alert</span><span>Human review</span><span>Decision</span><span>Incident record</span><span>Evidence check</span><span>Report</span></div>
+    <div class="grid-live">
+      <div class="col">
+        <div class="card">
+          <header><h2>Incident history</h2><button class="btn small" id="incExportAll">Export all (JSON)</button></header>
+          <div class="tablewrap"><table><thead><tr><th>Incident</th><th>Date · time</th><th>Track</th><th>Zone</th><th>Threat</th><th>Decision</th><th>Evidence</th></tr></thead><tbody id="incList"></tbody></table></div>
+        </div>
+        <div class="card" id="incDetail"><p class="muted">Select an incident.</p></div>
+      </div>
+      <div class="col">
+        <div class="card" id="evidenceCard"><header><h2>Evidence</h2></header><p class="muted">Select an incident.</p></div>
+        <div class="card">
+          <header><h3>Check an exported file</h3></header>
+          <p class="muted small" style="margin:0 0 8px">Checks an exported incident or capsule file against the demo signing key registered in this browser.</p>
+          <label class="btn small" style="display:inline-block">Choose file (.json)<input type="file" id="verifyFile" accept=".json,application/json" hidden></label>
+          <div id="verifyFileOut"></div>
+        </div>
+        <div class="card">
+          <h3>About this evidence</h3>
+          <p class="note">Each capsule is hashed (SHA-256) and signed (ECDSA P-256), so any later change is detected: it is <b>tamper-evident</b>. It is not secure storage and not automatically admissible in court. The signing key is a demo key generated in this browser, not a hardware-backed device identity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header><h2 id="modalTitle"></h2><div class="row" id="modalActions"></div></header><div id="modalBody"></div></div></div>
+<div class="toast" id="toast" aria-live="polite"></div>

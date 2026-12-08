@@ -1,0 +1,1892 @@
+[
+ {
+  "lang": "en",
+  "key": "HIGH_intake_TRANSIT",
+  "text": "Warning. A drone is passing through near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_HOVER",
+  "text": "Warning. A drone is hovering near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_ORBIT",
+  "text": "Warning. A drone is circling near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_APPROACH",
+  "text": "Warning. A drone is approaching near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_DESCENT",
+  "text": "Warning. A drone is descending near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_intake_UNKNOWN",
+  "text": "Warning. A drone is just detected near Water Intake. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_TRANSIT",
+  "text": "Warning. A drone is passing through near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_HOVER",
+  "text": "Warning. A drone is hovering near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_ORBIT",
+  "text": "Warning. A drone is circling near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_APPROACH",
+  "text": "Warning. A drone is approaching near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_DESCENT",
+  "text": "Warning. A drone is descending near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_transformer_UNKNOWN",
+  "text": "Warning. A drone is just detected near Transformer Yard. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_TRANSIT",
+  "text": "Warning. A drone is passing through near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_HOVER",
+  "text": "Warning. A drone is hovering near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_ORBIT",
+  "text": "Warning. A drone is circling near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_APPROACH",
+  "text": "Warning. A drone is approaching near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_DESCENT",
+  "text": "Warning. A drone is descending near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_chlorine_UNKNOWN",
+  "text": "Warning. A drone is just detected near Chlorine Unloading Bay. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_TRANSIT",
+  "text": "Warning. A drone is passing through near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_HOVER",
+  "text": "Warning. A drone is hovering near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_ORBIT",
+  "text": "Warning. A drone is circling near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_APPROACH",
+  "text": "Warning. A drone is approaching near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_DESCENT",
+  "text": "Warning. A drone is descending near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_filters_UNKNOWN",
+  "text": "Warning. A drone is just detected near Filter Beds. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_TRANSIT",
+  "text": "Warning. A drone is passing through near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_HOVER",
+  "text": "Warning. A drone is hovering near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_ORBIT",
+  "text": "Warning. A drone is circling near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_APPROACH",
+  "text": "Warning. A drone is approaching near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_DESCENT",
+  "text": "Warning. A drone is descending near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_admin_UNKNOWN",
+  "text": "Warning. A drone is just detected near Admin Block. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_TRANSIT",
+  "text": "Warning. A drone is passing through near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_HOVER",
+  "text": "Warning. A drone is hovering near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_ORBIT",
+  "text": "Warning. A drone is circling near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_APPROACH",
+  "text": "Warning. A drone is approaching near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_DESCENT",
+  "text": "Warning. A drone is descending near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_carpark_UNKNOWN",
+  "text": "Warning. A drone is just detected near Car Park. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_TRANSIT",
+  "text": "Warning. A drone is passing through near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_HOVER",
+  "text": "Warning. A drone is hovering near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_ORBIT",
+  "text": "Warning. A drone is circling near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_SURVEY",
+  "text": "Warning. A drone is surveying in a grid near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_APPROACH",
+  "text": "Warning. A drone is approaching near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_DESCENT",
+  "text": "Warning. A drone is descending near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_MANOEUVRE",
+  "text": "Warning. A drone is manoeuvring near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "HIGH_generic_UNKNOWN",
+  "text": "Warning. A drone is just detected near a protected area. Threat level high. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_TRANSIT",
+  "text": "Drone passing through near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_HOVER",
+  "text": "Drone hovering near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_ORBIT",
+  "text": "Drone circling near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_SURVEY",
+  "text": "Drone surveying in a grid near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_APPROACH",
+  "text": "Drone approaching near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_DESCENT",
+  "text": "Drone descending near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_MANOEUVRE",
+  "text": "Drone manoeuvring near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_intake_UNKNOWN",
+  "text": "Drone just detected near Water Intake. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_TRANSIT",
+  "text": "Drone passing through near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_HOVER",
+  "text": "Drone hovering near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_ORBIT",
+  "text": "Drone circling near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_SURVEY",
+  "text": "Drone surveying in a grid near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_APPROACH",
+  "text": "Drone approaching near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_DESCENT",
+  "text": "Drone descending near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_MANOEUVRE",
+  "text": "Drone manoeuvring near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_transformer_UNKNOWN",
+  "text": "Drone just detected near Transformer Yard. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_TRANSIT",
+  "text": "Drone passing through near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_HOVER",
+  "text": "Drone hovering near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_ORBIT",
+  "text": "Drone circling near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_SURVEY",
+  "text": "Drone surveying in a grid near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_APPROACH",
+  "text": "Drone approaching near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_DESCENT",
+  "text": "Drone descending near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_MANOEUVRE",
+  "text": "Drone manoeuvring near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_chlorine_UNKNOWN",
+  "text": "Drone just detected near Chlorine Unloading Bay. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_TRANSIT",
+  "text": "Drone passing through near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_HOVER",
+  "text": "Drone hovering near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_ORBIT",
+  "text": "Drone circling near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_SURVEY",
+  "text": "Drone surveying in a grid near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_APPROACH",
+  "text": "Drone approaching near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_DESCENT",
+  "text": "Drone descending near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_MANOEUVRE",
+  "text": "Drone manoeuvring near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_filters_UNKNOWN",
+  "text": "Drone just detected near Filter Beds. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_TRANSIT",
+  "text": "Drone passing through near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_HOVER",
+  "text": "Drone hovering near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_ORBIT",
+  "text": "Drone circling near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_SURVEY",
+  "text": "Drone surveying in a grid near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_APPROACH",
+  "text": "Drone approaching near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_DESCENT",
+  "text": "Drone descending near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_MANOEUVRE",
+  "text": "Drone manoeuvring near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_admin_UNKNOWN",
+  "text": "Drone just detected near Admin Block. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_TRANSIT",
+  "text": "Drone passing through near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_HOVER",
+  "text": "Drone hovering near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_ORBIT",
+  "text": "Drone circling near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_SURVEY",
+  "text": "Drone surveying in a grid near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_APPROACH",
+  "text": "Drone approaching near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_DESCENT",
+  "text": "Drone descending near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_MANOEUVRE",
+  "text": "Drone manoeuvring near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_carpark_UNKNOWN",
+  "text": "Drone just detected near Car Park. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_TRANSIT",
+  "text": "Drone passing through near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_HOVER",
+  "text": "Drone hovering near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_ORBIT",
+  "text": "Drone circling near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_SURVEY",
+  "text": "Drone surveying in a grid near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_APPROACH",
+  "text": "Drone approaching near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_DESCENT",
+  "text": "Drone descending near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_MANOEUVRE",
+  "text": "Drone manoeuvring near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "MEDIUM_generic_UNKNOWN",
+  "text": "Drone just detected near a protected area. Threat level medium."
+ },
+ {
+  "lang": "en",
+  "key": "offline_cam1",
+  "text": "Attention. Camera 1 is offline. Please check it."
+ },
+ {
+  "lang": "en",
+  "key": "offline_cam2",
+  "text": "Attention. Camera 2 is offline. Please check it."
+ },
+ {
+  "lang": "en",
+  "key": "offline_micA",
+  "text": "Attention. Acoustic node A is offline. Please check it."
+ },
+ {
+  "lang": "en",
+  "key": "offline_micB",
+  "text": "Attention. Acoustic node B is offline. Please check it."
+ },
+ {
+  "lang": "en",
+  "key": "offline_generic",
+  "text": "Attention. A sensor is offline. Please check it."
+ },
+ {
+  "lang": "en",
+  "key": "attack",
+  "text": "Warning. Multiple sensors are offline. Check the site now."
+ },
+ {
+  "lang": "en",
+  "key": "recon",
+  "text": "Attention. Similar unapproved drone visits keep recurring near the site. Please review."
+ },
+ {
+  "lang": "en",
+  "key": "sec_IDENTITY",
+  "text": "Attention. A drone with an unknown or unauthorised identity is near the site. Please verify on camera."
+ },
+ {
+  "lang": "en",
+  "key": "sec_BADSIG",
+  "text": "Attention. A drone message failed the security signature check. Please investigate."
+ },
+ {
+  "lang": "en",
+  "key": "sec_SPOOF",
+  "text": "Warning. Possible GPS spoofing. The authorised drone's reported position does not match the camera. Contact the operator."
+ },
+ {
+  "lang": "en",
+  "key": "sec_REPLAY",
+  "text": "Attention. Replay attack detected. Old drone messages were sent again and have been rejected."
+ },
+ {
+  "lang": "en",
+  "key": "sec_COMPROMISE",
+  "text": "Warning. Potential compromise of an authorised drone. Several security checks failed. Call the operator and inform the control room now."
+ },
+ {
+  "lang": "en",
+  "key": "sec_RESTRICTED_chlorine",
+  "text": "Warning. A drone has entered the restricted zone Chlorine Unloading Bay. Inform the control room."
+ },
+ {
+  "lang": "en",
+  "key": "sec_RESTRICTED_generic",
+  "text": "Warning. A drone has entered the restricted zone a protected area. Inform the control room."
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_TRANSIT",
+  "text": "सावधान! जल इनटेक के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_HOVER",
+  "text": "सावधान! जल इनटेक के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_ORBIT",
+  "text": "सावधान! जल इनटेक के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_SURVEY",
+  "text": "सावधान! जल इनटेक के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_APPROACH",
+  "text": "सावधान! जल इनटेक के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_DESCENT",
+  "text": "सावधान! जल इनटेक के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_MANOEUVRE",
+  "text": "सावधान! जल इनटेक के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_intake_UNKNOWN",
+  "text": "सावधान! जल इनटेक के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_TRANSIT",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_HOVER",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_ORBIT",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_SURVEY",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_APPROACH",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_DESCENT",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_MANOEUVRE",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_transformer_UNKNOWN",
+  "text": "सावधान! ट्रांसफॉर्मर यार्ड के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_TRANSIT",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_HOVER",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_ORBIT",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_SURVEY",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_APPROACH",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_DESCENT",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_MANOEUVRE",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_chlorine_UNKNOWN",
+  "text": "सावधान! क्लोरीन अनलोडिंग बे के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_TRANSIT",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_HOVER",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_ORBIT",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_SURVEY",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_APPROACH",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_DESCENT",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_MANOEUVRE",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_filters_UNKNOWN",
+  "text": "सावधान! फ़िल्टर बेड के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_TRANSIT",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_HOVER",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_ORBIT",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_SURVEY",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_APPROACH",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_DESCENT",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_MANOEUVRE",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_admin_UNKNOWN",
+  "text": "सावधान! प्रशासनिक भवन के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_TRANSIT",
+  "text": "सावधान! पार्किंग के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_HOVER",
+  "text": "सावधान! पार्किंग के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_ORBIT",
+  "text": "सावधान! पार्किंग के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_SURVEY",
+  "text": "सावधान! पार्किंग के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_APPROACH",
+  "text": "सावधान! पार्किंग के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_DESCENT",
+  "text": "सावधान! पार्किंग के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_MANOEUVRE",
+  "text": "सावधान! पार्किंग के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_carpark_UNKNOWN",
+  "text": "सावधान! पार्किंग के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_TRANSIT",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_HOVER",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_ORBIT",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_SURVEY",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_APPROACH",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन पास आ रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_DESCENT",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_MANOEUVRE",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन घूम रहा है। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "HIGH_generic_UNKNOWN",
+  "text": "सावधान! संरक्षित क्षेत्र के पास ड्रोन अभी दिखा। ख़तरे का स्तर उच्च। कृपया कंट्रोल रूम को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_TRANSIT",
+  "text": "जल इनटेक के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_HOVER",
+  "text": "जल इनटेक के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_ORBIT",
+  "text": "जल इनटेक के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_SURVEY",
+  "text": "जल इनटेक के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_APPROACH",
+  "text": "जल इनटेक के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_DESCENT",
+  "text": "जल इनटेक के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_MANOEUVRE",
+  "text": "जल इनटेक के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_intake_UNKNOWN",
+  "text": "जल इनटेक के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_TRANSIT",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_HOVER",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_ORBIT",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_SURVEY",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_APPROACH",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_DESCENT",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_MANOEUVRE",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_transformer_UNKNOWN",
+  "text": "ट्रांसफॉर्मर यार्ड के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_TRANSIT",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_HOVER",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_ORBIT",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_SURVEY",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_APPROACH",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_DESCENT",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_MANOEUVRE",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_chlorine_UNKNOWN",
+  "text": "क्लोरीन अनलोडिंग बे के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_TRANSIT",
+  "text": "फ़िल्टर बेड के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_HOVER",
+  "text": "फ़िल्टर बेड के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_ORBIT",
+  "text": "फ़िल्टर बेड के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_SURVEY",
+  "text": "फ़िल्टर बेड के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_APPROACH",
+  "text": "फ़िल्टर बेड के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_DESCENT",
+  "text": "फ़िल्टर बेड के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_MANOEUVRE",
+  "text": "फ़िल्टर बेड के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_filters_UNKNOWN",
+  "text": "फ़िल्टर बेड के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_TRANSIT",
+  "text": "प्रशासनिक भवन के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_HOVER",
+  "text": "प्रशासनिक भवन के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_ORBIT",
+  "text": "प्रशासनिक भवन के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_SURVEY",
+  "text": "प्रशासनिक भवन के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_APPROACH",
+  "text": "प्रशासनिक भवन के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_DESCENT",
+  "text": "प्रशासनिक भवन के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_MANOEUVRE",
+  "text": "प्रशासनिक भवन के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_admin_UNKNOWN",
+  "text": "प्रशासनिक भवन के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_TRANSIT",
+  "text": "पार्किंग के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_HOVER",
+  "text": "पार्किंग के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_ORBIT",
+  "text": "पार्किंग के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_SURVEY",
+  "text": "पार्किंग के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_APPROACH",
+  "text": "पार्किंग के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_DESCENT",
+  "text": "पार्किंग के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_MANOEUVRE",
+  "text": "पार्किंग के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_carpark_UNKNOWN",
+  "text": "पार्किंग के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_TRANSIT",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन गुज़र रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_HOVER",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन एक जगह मंडरा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_ORBIT",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन चक्कर लगा रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_SURVEY",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन क्षेत्र का सर्वेक्षण कर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_APPROACH",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन पास आ रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_DESCENT",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन नीचे उतर रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_MANOEUVRE",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन घूम रहा है। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "MEDIUM_generic_UNKNOWN",
+  "text": "संरक्षित क्षेत्र के पास ड्रोन अभी दिखा। ख़तरे का स्तर मध्यम।"
+ },
+ {
+  "lang": "hi",
+  "key": "offline_cam1",
+  "text": "ध्यान दें। कैमरा एक बंद है। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "offline_cam2",
+  "text": "ध्यान दें। कैमरा दो बंद है। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "offline_micA",
+  "text": "ध्यान दें। ध्वनि नोड ए बंद है। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "offline_micB",
+  "text": "ध्यान दें। ध्वनि नोड बी बंद है। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "offline_generic",
+  "text": "ध्यान दें। एक सेंसर बंद है। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "attack",
+  "text": "सावधान! कई सेंसर बंद हैं। तुरंत साइट की जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "recon",
+  "text": "ध्यान दें। साइट के पास मिलती-जुलती अनधिकृत ड्रोन विज़िट बार-बार हो रही हैं। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_IDENTITY",
+  "text": "ध्यान दें। अज्ञात या अनधिकृत पहचान वाला ड्रोन साइट के पास है। कृपया कैमरे पर जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_BADSIG",
+  "text": "ध्यान दें। ड्रोन के संदेश की सुरक्षा हस्ताक्षर जाँच विफल हुई। कृपया जाँच करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_SPOOF",
+  "text": "चेतावनी। संभावित जीपीएस स्पूफिंग। अधिकृत ड्रोन की बताई गई स्थिति कैमरे से मेल नहीं खाती। ऑपरेटर से संपर्क करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_REPLAY",
+  "text": "ध्यान दें। रीप्ले हमला पकड़ा गया। ड्रोन के पुराने संदेश दोबारा भेजे गए और अस्वीकार कर दिए गए।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_COMPROMISE",
+  "text": "चेतावनी। अधिकृत ड्रोन से छेड़छाड़ की आशंका। कई सुरक्षा जाँच विफल हुईं। ऑपरेटर को फ़ोन करें और नियंत्रण कक्ष को तुरंत सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_RESTRICTED_chlorine",
+  "text": "चेतावनी। ड्रोन प्रतिबंधित क्षेत्र क्लोरीन अनलोडिंग बे में घुस गया है। नियंत्रण कक्ष को सूचित करें।"
+ },
+ {
+  "lang": "hi",
+  "key": "sec_RESTRICTED_generic",
+  "text": "चेतावनी। ड्रोन प्रतिबंधित क्षेत्र संरक्षित क्षेत्र में घुस गया है। नियंत्रण कक्ष को सूचित करें।"
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_TRANSIT",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_HOVER",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_ORBIT",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_SURVEY",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_APPROACH",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_DESCENT",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_MANOEUVRE",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_intake_UNKNOWN",
+  "text": "सावधान! पाणी इनटेक जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_TRANSIT",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_HOVER",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_ORBIT",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_SURVEY",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_APPROACH",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_DESCENT",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_MANOEUVRE",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_transformer_UNKNOWN",
+  "text": "सावधान! ट्रान्सफॉर्मर यार्ड जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_TRANSIT",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_HOVER",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_ORBIT",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_SURVEY",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_APPROACH",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_DESCENT",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_MANOEUVRE",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_chlorine_UNKNOWN",
+  "text": "सावधान! क्लोरीन उतराई जागा जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_TRANSIT",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_HOVER",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_ORBIT",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_SURVEY",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_APPROACH",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_DESCENT",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_MANOEUVRE",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_filters_UNKNOWN",
+  "text": "सावधान! फिल्टर बेड जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_TRANSIT",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_HOVER",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_ORBIT",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_SURVEY",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_APPROACH",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_DESCENT",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_MANOEUVRE",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_admin_UNKNOWN",
+  "text": "सावधान! प्रशासकीय इमारत जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_TRANSIT",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_HOVER",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_ORBIT",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_SURVEY",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_APPROACH",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_DESCENT",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_MANOEUVRE",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_carpark_UNKNOWN",
+  "text": "सावधान! वाहनतळ जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_TRANSIT",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन पार जात आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_HOVER",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_ORBIT",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_SURVEY",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_APPROACH",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन जवळ येत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_DESCENT",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन खाली उतरत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_MANOEUVRE",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन हालचाल करत आहे. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "HIGH_generic_UNKNOWN",
+  "text": "सावधान! संरक्षित क्षेत्र जवळ ड्रोन नुकताच आढळला. धोका पातळी उच्च. कृपया नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_TRANSIT",
+  "text": "पाणी इनटेक जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_HOVER",
+  "text": "पाणी इनटेक जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_ORBIT",
+  "text": "पाणी इनटेक जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_SURVEY",
+  "text": "पाणी इनटेक जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_APPROACH",
+  "text": "पाणी इनटेक जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_DESCENT",
+  "text": "पाणी इनटेक जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_MANOEUVRE",
+  "text": "पाणी इनटेक जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_intake_UNKNOWN",
+  "text": "पाणी इनटेक जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_TRANSIT",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_HOVER",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_ORBIT",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_SURVEY",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_APPROACH",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_DESCENT",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_MANOEUVRE",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_transformer_UNKNOWN",
+  "text": "ट्रान्सफॉर्मर यार्ड जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_TRANSIT",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_HOVER",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_ORBIT",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_SURVEY",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_APPROACH",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_DESCENT",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_MANOEUVRE",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_chlorine_UNKNOWN",
+  "text": "क्लोरीन उतराई जागा जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_TRANSIT",
+  "text": "फिल्टर बेड जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_HOVER",
+  "text": "फिल्टर बेड जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_ORBIT",
+  "text": "फिल्टर बेड जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_SURVEY",
+  "text": "फिल्टर बेड जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_APPROACH",
+  "text": "फिल्टर बेड जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_DESCENT",
+  "text": "फिल्टर बेड जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_MANOEUVRE",
+  "text": "फिल्टर बेड जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_filters_UNKNOWN",
+  "text": "फिल्टर बेड जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_TRANSIT",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_HOVER",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_ORBIT",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_SURVEY",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_APPROACH",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_DESCENT",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_MANOEUVRE",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_admin_UNKNOWN",
+  "text": "प्रशासकीय इमारत जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_TRANSIT",
+  "text": "वाहनतळ जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_HOVER",
+  "text": "वाहनतळ जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_ORBIT",
+  "text": "वाहनतळ जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_SURVEY",
+  "text": "वाहनतळ जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_APPROACH",
+  "text": "वाहनतळ जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_DESCENT",
+  "text": "वाहनतळ जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_MANOEUVRE",
+  "text": "वाहनतळ जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_carpark_UNKNOWN",
+  "text": "वाहनतळ जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_TRANSIT",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन पार जात आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_HOVER",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन एका जागी थांबला आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_ORBIT",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन घिरट्या घालत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_SURVEY",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन परिसराचे सर्वेक्षण करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_APPROACH",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन जवळ येत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_DESCENT",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन खाली उतरत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_MANOEUVRE",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन हालचाल करत आहे. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "MEDIUM_generic_UNKNOWN",
+  "text": "संरक्षित क्षेत्र जवळ ड्रोन नुकताच आढळला. धोका पातळी मध्यम."
+ },
+ {
+  "lang": "mr",
+  "key": "offline_cam1",
+  "text": "लक्ष द्या. कॅमेरा एक बंद आहे. कृपया तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "offline_cam2",
+  "text": "लक्ष द्या. कॅमेरा दोन बंद आहे. कृपया तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "offline_micA",
+  "text": "लक्ष द्या. ध्वनी नोड ए बंद आहे. कृपया तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "offline_micB",
+  "text": "लक्ष द्या. ध्वनी नोड बी बंद आहे. कृपया तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "offline_generic",
+  "text": "लक्ष द्या. एक सेन्सर बंद आहे. कृपया तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "attack",
+  "text": "सावधान! अनेक सेन्सर बंद आहेत. त्वरित साइट तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "recon",
+  "text": "लक्ष द्या. साइटजवळ सारख्या अनधिकृत ड्रोन भेटी वारंवार होत आहेत. कृपया तपासणी करा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_IDENTITY",
+  "text": "लक्ष द्या. अज्ञात किंवा अनधिकृत ओळख असलेला ड्रोन साइटजवळ आहे. कृपया कॅमेऱ्यावर तपासा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_BADSIG",
+  "text": "लक्ष द्या. ड्रोनच्या संदेशाची सुरक्षा स्वाक्षरी तपासणी अयशस्वी झाली. कृपया चौकशी करा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_SPOOF",
+  "text": "इशारा. संभाव्य जीपीएस स्पूफिंग. अधिकृत ड्रोनने सांगितलेले स्थान कॅमेऱ्याशी जुळत नाही. ऑपरेटरशी संपर्क साधा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_REPLAY",
+  "text": "लक्ष द्या. रीप्ले हल्ला आढळला. ड्रोनचे जुने संदेश पुन्हा पाठवले गेले आणि ते नाकारले आहेत."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_COMPROMISE",
+  "text": "इशारा. अधिकृत ड्रोनशी छेडछाड झाल्याची शक्यता. अनेक सुरक्षा तपासण्या अयशस्वी झाल्या. ऑपरेटरला फोन करा आणि नियंत्रण कक्षाला त्वरित कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_RESTRICTED_chlorine",
+  "text": "इशारा. ड्रोन प्रतिबंधित क्षेत्र क्लोरीन उतराई जागा मध्ये शिरला आहे. नियंत्रण कक्षाला कळवा."
+ },
+ {
+  "lang": "mr",
+  "key": "sec_RESTRICTED_generic",
+  "text": "इशारा. ड्रोन प्रतिबंधित क्षेत्र संरक्षित क्षेत्र मध्ये शिरला आहे. नियंत्रण कक्षाला कळवा."
+ }
+]

@@ -98,10 +98,15 @@ python test/e2e.py                # 99 browser checks (about 5 minutes)
 python test/e2e.py --demo         # also runs the guided demo
 ```
 
-## Deploy on Render
+Demo
 
-The app is a static site. Commit the source and the rebuilt `dist/index.html` to the GitHub repository connected to Render and push;
-Render redeploys. For a new static site: build command empty (because `dist/` is committed), publish directory `dist`.
+Live Application: https://skykavach-secure-drone-monitoring.onrender.com
+
+Team
+
+DRISHTI4VAYU
+
+Developed for the SEVA Innovation Challenge.
 
 ## Limitations
 - v5.2 security modules: the drone, its beacon radio link and the independent camera-derived position are **simulated**. Keys are generated in the browser; UINs are demo values not checked with DGCA. See `docs/SECURE_IDENTITY.md`.

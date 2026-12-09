@@ -5,7 +5,10 @@
 Team **DRISHTI4VAYU** · SEVA First Innovation Challenge 2026
 Problem statement: **Secure Drones, Counter-Drone Systems and Critical-Infrastructure Surveillance**
 
-🔗 **Live demo:** https://skykavach.onrender.com (best in Microsoft Edge)
+🔗 **Live demo:** https://skykavach-secure-drone-monitoring.onrender.com (best in Microsoft Edge; the free server may take 30–60 s to wake up)
+📂 **Code:** https://github.com/Siddhitapase20/SkyKavach-Secure-Drone-Monitoring
+
+**Try it in 1 minute:** open the live demo → enter your name → choose **Admin** → press **▶ Guided demo**. It walks through every feature by itself in about 3½ minutes, with buzzer and spoken alerts (choose मराठी / हिंदी / EN in **Settings** first).
 
 > **Prototype status:** drone observations, the drone beacon radio link and camera positions are **SIMULATION**.
 > The threat engine (TISE 2.0), behaviour analysis, drone identity cryptography (ECDSA P-256), GPS-spoofing detection
@@ -202,6 +205,8 @@ Python build script, Node.js unit tests, Playwright browser tests. The whole app
 
 No install and no server.
 
+Use the live demo, https://skykavach-secure-drone-monitoring.onrender.com, or run it offline:
+
 1. Download or clone this repository.
 2. Open `dist/index.html` in **Microsoft Edge** or Chrome (double-click on Windows).
 3. Enter a name, choose **Admin** and click **Open dashboard**.
@@ -375,6 +380,13 @@ skykavach/
 
 ## Team
 
-**DRISHTI4VAYU** · SEVA First Innovation Challenge 2026
+**DRISHTI4VAYU** · Ramdeobaba University (RBU), Nagpur · SEVA First Innovation Challenge 2026
+
+| Member | Role |
+| --- | --- |
+| Dhanshree Mungle | Team lead · AI / ML |
+| Siddhi Tapase | Embedded & IoT nodes |
+| Madhulika Deshpande | Security & evidence |
+| Mansi Jain | Dashboard & UX |
 
 *SkyKavach is a hackathon prototype for demonstration and evaluation. It is not certified for operational security use.*

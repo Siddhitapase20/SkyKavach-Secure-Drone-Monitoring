@@ -160,6 +160,11 @@ th.cur, td.cur { background: color-mix(in srgb, var(--accent) 10%, transparent);
 .democap { border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); border-radius: 8px; padding: 10px 14px; display: grid; gap: 2px; position: sticky; top: 64px; z-index: 15; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
 .democap b { font-family: var(--f-display); font-size: 18px; color: var(--ink); }
 .democap span { color: var(--ink); font-size: 13.5px; }
+.democap { position: sticky; overflow: hidden; }
+.democap span { font-size: 15px; line-height: 1.45; }
+.democap em { font-style: normal; font-weight: 600; color: var(--accent); font-size: 15px; }
+.democap small { color: var(--muted); font-size: 11.5px; }
+.democap i { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--accent); transition: width .4s ease; }
 main > .democap:not([hidden]) { margin-bottom: 12px; }
 @media (max-width: 720px) { .democap { top: 0; } }
 

@@ -2,7 +2,7 @@
 
 Setup once:   pip install playwright   then   python -m playwright install chromium
 Run:          python test/e2e.py            (about 3 minutes)
-              python test/e2e.py --demo     (also runs the full guided demo, about 2 more minutes)
+              python test/e2e.py --demo     (also runs the full guided demo, about 3 more minutes)
 
 Opens dist/index.html (build it first with `python build.py`). Works on Windows, macOS and Linux.
 Prints one line per check and exits with code 1 if any check fails.
@@ -381,14 +381,24 @@ async def main(with_demo):
         await pg.screenshot(path=str(SHOTS / 'dashboard.png'), full_page=True)
 
         if with_demo:
-            await ev("SKAPP.S.running = true")
-            await pg.click('#demoBtn'); steps = set()
+            await ev("SKAPP.S.running = true; SKAPP.speaker.mode = 'off'; window.__spoken = []; window.__tone = []; window.__sound0 = SKAPP.S.sound")
+            await ev("document.querySelector('#langSeg [data-lang=mr]').click()")
+            await pg.click('#demoBtn'); steps = set(); seen_cls = set()
             for i in range(400):
                 await pg.wait_for_timeout(1000)
-                c = await ev("document.querySelector('#demoCaption').hidden ? '' : document.querySelector('#demoCaption b').innerText")
-                if c: steps.add(c.split('·')[0].strip())
-                if i > 5 and await ev("!document.querySelector('#demoBtn').textContent.includes('Stop')"): break
-            check(len([s for s in steps if '/' in s]) == 9 and 'Demo complete' in steps, f'Guided demo shows all 9 steps ({i} s)', sorted(steps))
+                c = await ev("document.querySelector('#demoCaption').hidden ? '' : document.querySelector('#demoCaption').innerText")
+                if c: steps.add(c.split('·')[0].strip()); seen_cls.update(k for k in ['Birds', 'LOW', 'MEDIUM', 'HIGH alert', 'PASS', 'FAIL', 'Save as PDF', 'AUTHORISED', 'UNAUTHORISED', 'VERIFIED', 'CAUTION', 'HIGH RISK', 'CRITICAL', 'CLAIMS', 'OFFLINE'] if k in c)
+                if c and await ev("SKAPP.S.sound"): await ev("window.__tone.push(1)")
+                if c and 'Incident report' in c and await ev("!document.querySelector('#modal').hidden"): seen_cls.add('report open')
+                if i > 5 and await ev("document.querySelector('#demoCaption').hidden"): break
+            check(len([s for s in steps if '/' in s]) == 12 and any(s.startswith('Demo complete') for s in steps) and i < 280, f'Guided demo plays all 12 steps in about {i} s', sorted(steps))
+            check(len(seen_cls) == 16, 'Guided demo shows birds, LOW → MEDIUM → HIGH, PASS → FAIL, the PDF report, AUTHORISED → UNAUTHORISED, VERIFIED, CAUTION → HIGH RISK, the map gap, CRITICAL and sensors OFFLINE', sorted(seen_cls))
+            check(len(await ev("window.__tone")) > 20, 'Alert tone (buzzer) is on during the demo')
+            check(await ev("SKAPP.S.running === true && SKAPP.S.sound === window.__sound0"), 'After the demo the simulation keeps running (live detection) and the tone setting is restored')
+            keys = await ev("window.__spoken.map(s => s.k + '/' + s.l)")
+            check(all(any(k.startswith(x) and k.endswith('/mr') for k in keys) for x in ['HIGH_intake_ORBIT', 'sec_SPOOF', 'sec_COMPROMISE']), 'Guided demo speaks the HIGH, spoofing and compromise alerts in Marathi', keys)
+            check(await ev("SKAPP.speaker.mode") == 'off', 'Spoken-alert setting restored after the demo')
+            await ev("document.querySelector('#langSeg [data-lang=en]').click()")
 
         check(not errors, 'No page or console errors', errors[:5])
         await browser.close()

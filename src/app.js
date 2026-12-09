@@ -281,13 +281,16 @@
   }
   function chime() {
     const ac = audio(); if (!ac) return;
-    [880, 1320].forEach((f, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0.06, ac.currentTime + i * 0.15); g.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + i * 0.15 + 0.4); o.connect(g); g.connect(ac.destination); o.start(ac.currentTime + i * 0.15); o.stop(ac.currentTime + i * 0.15 + 0.45); });
+    [880, 1320].forEach((f, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0.15, ac.currentTime + i * 0.15); g.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + i * 0.15 + 0.4); o.connect(g); g.connect(ac.destination); o.start(ac.currentTime + i * 0.15); o.stop(ac.currentTime + i * 0.15 + 0.45); });
   }
-  function setSound(on) {
+  function setSound(on, quiet) {
     S.sound = on;
     $('#soundBtn').setAttribute('aria-pressed', String(on)); $('#soundBtn').textContent = on ? '🔊 Tone on' : '🔈 Tone off';
-    if (on) { const ac = audio(); if (ac && ac.state === 'suspended') ac.resume(); chime(); }
+    if (on) { const ac = audio(); if (ac && ac.state === 'suspended') ac.resume(); if (!quiet) chime(); }
+    if (typeof saveVoiceSettings === 'function' && !quiet) saveVoiceSettings();
   }
+  // browsers only start sound after a click: wake the audio on the first click if the tone is on
+  document.addEventListener('pointerdown', () => { if (S.sound) audio(); }, true);
 
   /* ---------------- spoken alerts: English, Hindi, Marathi (src/voice.js) ---------------- */
   const VOICE_KEY = 'skykavach.v5.voice';
@@ -323,10 +326,11 @@
     setHTML(sel, `<option value="">Voice: automatic (${list.length ? 'best ' + SKVoice.LANG_NAME[S.lang] : 'recorded clips'})</option>` + list.map(v => `<option value="${esc(v.voiceURI)}"${v.voiceURI === speaker.voiceURI ? ' selected' : ''}>${esc(v.name)}</option>`).join(''));
     sel.title = list.length ? `${list.length} ${SKVoice.LANG_NAME[S.lang]} voice(s) in this browser` : `No ${SKVoice.LANG_NAME[S.lang]} voice in this browser: Microsoft Edge has natural Hindi and Marathi voices, or record clips with make_voices.py`;
   }
-  function saveVoiceSettings() { try { localStorage.setItem(VOICE_KEY, JSON.stringify({ mode: speaker.mode, lang: S.lang, voiceURI: speaker.voiceURI })); } catch (e) { /* storage blocked */ } }
+  function saveVoiceSettings() { try { localStorage.setItem(VOICE_KEY, JSON.stringify({ mode: speaker.mode, lang: S.lang, voiceURI: speaker.voiceURI, sound: !!S.sound })); } catch (e) { /* storage blocked */ } }
   function testVoice() {
     const z = zoneById('intake') ? 'intake' : 'generic';
-    speaker.speak(SKVoice.sentence(SKDATA, S.lang, 'HIGH', { zoneId: z, pattern: 'ORBIT' }), SKVoice.phraseKey('HIGH', { zoneId: z, pattern: 'ORBIT' }), 2, true);
+    const go = () => speaker.speak(SKVoice.sentence(SKDATA, S.lang, 'HIGH', { zoneId: z, pattern: 'ORBIT' }), SKVoice.phraseKey('HIGH', { zoneId: z, pattern: 'ORBIT' }), 2, true);
+    if (S.sound) { siren(); setTimeout(go, 2100); } else go(); // with the tone on, Test voice plays the buzzer first, like a real HIGH alert
   }
 
   /* ---------------- simulated camera view (image coordinates) and sensor health ---------------- */
@@ -1226,7 +1230,14 @@
     catch (e) { toast('Saving files is not available here'); }
   }
 
-  /* ---------------- guided demo (autopilot) ---------------- */
+  /* ---------------- guided demo (autopilot) ----------------
+   * Final combined demo (v5.2): the pitch-script order plus everything the earlier demo showed.
+   * Dashboard → passing drone and birds → suspicious orbiting (LOW → MEDIUM → HIGH, buzzer + spoken alert)
+   * → Threat Intelligence → incident decision, evidence PASS / FAIL and the evidence report (Print / Save as PDF)
+   * → authorised drone (registry match → AUTHORISED → UNAUTHORISED) → Secure Drone Identity (VERIFIED)
+   * → Integrity & Spoofing (CAUTION → HIGH RISK) → Site Digital Twin gap → CRITICAL compromise
+   * → sensor failure (buzzer) → closing. It drives the existing features with the same actions a person would use.
+   * Alert tone and spoken alerts are switched on for the demo and restored afterwards; the simulation keeps running. */
   let demo = null;
   async function guidedDemo() {
     if (demo) { demo.stop = true; return; }
@@ -1235,55 +1246,152 @@
     const cap = $('#demoCaption');
     const wait = ms => new Promise((res, rej) => { const t0 = performance.now(); const tick = () => { if (ctl.stop) return rej('stop'); if (performance.now() - t0 >= ms) return res(); setTimeout(tick, 100); }; tick(); });
     const until = async (cond, maxMs = 60000) => { const t0 = performance.now(); while (!cond()) { if (ctl.stop) throw 'stop'; if (performance.now() - t0 > maxMs) return false; await wait(150); } return true; };
-    let n = 0; const total = 9;
-    const say = (title, line) => { n++; cap.hidden = false; cap.innerHTML = `<b>${n}/${total} · ${esc(title)}</b><span>${esc(line)}</span>`; };
+    const total = 12, startedAt = performance.now();
+    let n = 0;
+    const clock = () => { const s = Math.round((performance.now() - startedAt) / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+    /** caption: step title, what is happening, and the key point to say out loud */
+    const say = (title, line, key) => { cap.hidden = false; cap.innerHTML = `<b>${n}/${total} · ${esc(title)}</b><span>${esc(line)}</span>${key ? `<em>${esc(key)}</em>` : ''}<i style="width:${Math.round(n / total * 100)}%"></i><small>Guided demo · ${clock()}</small>`; };
+    const step = (title, line, key) => { n++; say(title, line, key); };
     const speedTo = v => { S.speed = v; $$('#speedSeg [data-speed]').forEach(x => x.setAttribute('aria-pressed', +x.dataset.speed === v ? 'true' : 'false')); };
-    const prevRole = S.role;
+    const prevRole = S.role, prevVoice = speaker.mode, prevSound = S.sound;
     const asRole = r => { S.role = r; applyRoleUI(); };
     const drone = () => S.tracks.find(t => t.cls === 'drone');
+    const lang = () => SKVoice.LANG_NAME[S.lang];
     try {
       S.running = true; $('#playBtn').textContent = '❚❚';
       Object.keys(S.attacks).forEach(k => { S.attacks[k] = false; });
       asRole('Admin');
-      setView('dashboard'); say('Dashboard', 'Detection status, active drone observations, threat levels, camera and sensor status, recent alerts and incidents. Input in this prototype is SIMULATION.'); await wait(6000);
+      // buzzer and spoken alerts are part of the story: switch them on for the demo
+      if (!S.sound) setSound(true);
+      if (speaker.mode === 'off') { speaker.mode = 'high'; const vm = $('#voiceMode'); if (vm) vm.value = 'high'; updateVoiceChip(); }
+
+      // 1. Dashboard
+      setView('dashboard'); speedTo(1);
+      step('Dashboard', 'The SkyKavach command centre for a demo water treatment plant: detection status, threat levels, cameras and sensors, alerts and incidents on one screen.',
+        'Input is SIMULATION today; the scoring, cryptography and detection logic are real code.');
+      await wait(9000);
+
+      // 2. Detection and tracking: passing drone and birds
       setView('detection'); speedTo(4); runScenario(SCENARIOS.find(x => x.id === 'transit'));
-      say('Detection and tracking', 'Boxes, class, confidence and track IDs in image coordinates. Birds are shown but not scored. The pipeline panel shows YOLO and ByteTrack are not connected yet.'); await wait(9000);
-      setView('twin'); say('Site Digital Twin', 'The protected site in site coordinates: restricted, sensitive and public zones with criticality and alert boundaries, plus cameras and sensors with Online / Offline status.'); await wait(6000);
-      setView('detection'); runScenario(SCENARIOS.find(x => x.id === 'orbit'));
-      say('Suspicious orbiting', 'A drone circles the water intake, a criticality-3 zone. Time nearby builds up, so the threat rises LOW → MEDIUM → HIGH.');
+      step('Detection & tracking', 'Every object gets a box, class, confidence and track ID. Birds are shown but not scored. A drone just passing far from critical zones stays LOW.',
+        'The pipeline panel is honest: YOLO and ByteTrack are not connected yet.');
+      await wait(9000);
+
+      // 3. Live threat: suspicious orbiting
+      runScenario(SCENARIOS.find(x => x.id === 'orbit'));
+      step('Live threat: suspicious orbiting', 'A drone enters and circles the Water Intake, the most critical zone (criticality 3).', 'Threat level now: LOW.');
+      await until(() => drone() && drone().score && drone().score.level !== 'LOW', 60000);
+      say('Live threat: suspicious orbiting', 'It keeps staying near a critical zone, so the risk keeps rising.', 'Threat level now: MEDIUM.');
       await until(() => drone() && drone().score && drone().score.level === 'HIGH', 90000);
+      say('Live threat: suspicious orbiting', `HIGH alert: the buzzer sounds and the guard hears the alert in ${lang()}. Guards are not always looking at a screen.`,
+        'Spoken alerts in English, Hindi and Marathi.');
+      await wait(11000);
+
+      // 4. Why is it HIGH? Explainable TISE 2.0
       S.selectedId = drone() && drone().id; setView('threat');
-      say('Explainable TISE 2.0', 'Each factor with its meaning, the reasons, the authorisation status (UNVERIFIED, not hostile) and a recommended action for a person.'); await wait(9000);
+      step('Threat Intelligence: why HIGH?', 'TISE 2.0 looks at six things: how critical the zone is, how close the drone is, how long it stays, where it is heading, how it behaves (circling scores higher) and the site alert level.',
+        'Every factor is explained in plain words.');
+      await wait(9000);
+      say('Threat Intelligence: why HIGH?', 'The drone is UNVERIFIED (not in the approved-flight registry), which does not mean hostile. A recommended action is given to the guard.',
+        'A person decides. SkyKavach never jams, spoofs or shoots down a drone.');
+      await wait(7000);
+
+      // 5. Incident, decision, evidence and the report
       await until(() => S.incidents.some(i => i.capsuleId), 30000);
-      const inc = S.incidents.find(i => i.capsuleId && !i.decision) || S.incidents[0];
+      const inc = S.incidents.find(i => i.capsuleId && !i.decision) || S.incidents.find(i => i.capsuleId) || S.incidents[0];
       if (inc) { S.selectedInc = inc.id; dirty.incidents = true; }
       setView('incidents');
-      say('Incident and decision', 'The HIGH alert opened an incident and captured evidence. A person records the decision and a note.'); await wait(4000);
+      step('Incidents & Evidence', 'The HIGH alert opened an incident by itself and captured evidence: track, reasons and camera frames, sealed with a SHA-256 hash and an ECDSA signature.',
+        'The operator records a decision and a note.');
+      await wait(3500);
       if (inc && !inc.decision) decideIncident(inc, 'Confirmed security concern', 'Demo: activity verified on camera by the security team');
       await wait(3000);
       const c = inc && S.capsules.find(x => x.payload.capsuleId === inc.capsuleId);
       if (c) {
-        say('Verifiable evidence', 'Verify: SHA-256 hash and ECDSA signature match. Change one byte and verification fails. (Demo browser key, not hardware-backed.)');
-        await verifyCapsuleUI(c); renderPanels(); await wait(3500);
-        toggleTamper(c); await verifyCapsuleUI(c); renderPanels(); await wait(3500);
+        await verifyCapsuleUI(c); renderPanels();
+        say('Incidents & Evidence', 'Verify: the hash and signature match.', 'PASS: unchanged since it was captured.');
+        await wait(5000);
         toggleTamper(c); await verifyCapsuleUI(c); renderPanels();
-        openIncidentReport(inc); await wait(4000); closeModal();
-      }
+        say('Incidents & Evidence', 'Now just one byte of the evidence is changed, and it is verified again.', 'FAIL: nobody can quietly edit the evidence later.');
+        await wait(6000);
+        toggleTamper(c); await verifyCapsuleUI(c); renderPanels();
+        openIncidentReport(inc);
+        say('Incident report', 'A complete incident report with the evidence details, ready to Print or Save as PDF for the control room or police.', 'One click: Print / Save as PDF.');
+        await wait(6000); closeModal();
+      } else await wait(3000);
+
+      // 6. Authorised drone: registry match, then leaves its zone
       setView('detection'); speedTo(4); runScenario(SCENARIOS.find(x => x.id === 'authorised'));
-      say('Authorised drone', 'An inspection drone flies in its approved zone and time. SkyKavach suggests a registry match; a person confirms: AUTHORISED. When it leaves its zone it becomes UNAUTHORISED.');
+      step('Authorised drone', 'An inspection drone flies in its approved zone and time. SkyKavach suggests a match with the approved-flight registry and a person confirms it.',
+        'Result: AUTHORISED, so no alarm.');
       await until(() => drone() && drone().auth === 'PENDING', 30000); await wait(2000);
       if (drone() && drone().auth === 'PENDING') matchTrack(drone(), drone().permitId);
       S.selectedId = drone() && drone().id; setView('threat');
-      await until(() => drone() && drone().regId && drone().auth === 'VOID', 60000); await wait(4000);
-      setView('twin'); S.attacks.cover = true; S.attacks.power = true; dirty.setup = true;
-      say('Sensor failure', 'Camera 1 is covered and acoustic node A loses power (simulated). Each goes OFFLINE; two within 30 s raise a high-priority sensor alert.');
-      await until(() => Object.values(S.health).some(h => h.state === 'ATTACK'), 25000); await wait(4000);
-      Object.keys(S.attacks).forEach(k => { S.attacks[k] = false; }); dirty.setup = true;
-      setView('dashboard');
-      cap.innerHTML = '<b>Demo complete</b><span>Detect and track, assess the threat with site context, verify authorisation, keep verifiable incident evidence. SkyKavach never jams, spoofs or disables a drone. Next milestone: YOLO + ByteTrack on real video.</span>';
+      await until(() => drone() && drone().regId && drone().auth === 'VOID', 60000);
+      say('Authorised drone', 'The same drone now leaves its approved zone.', 'Now UNAUTHORISED: permission is checked all the time, not just once.');
+      await wait(5000);
+
+      // 7. Secure Drone Identity: signed beacons
+      setView('secure'); speedTo(2);
+      step('Secure Drone Identity', 'A camera cannot read a drone’s registration. So every authorised drone has its own secret key and signs a beacon every second: ID, position, time and a one-time number.',
+        'SkyKavach checks each beacon against the public key in the registry.');
+      await SEC.runScenario(SKDATA.SEC_SCENARIOS.find(x => x.id === 'sec-hijack'));
+      const sd = () => S.sec.drones[SKDATA.SECURE_DRONE.droneId];
+      await until(() => sd() && sd().last && sd().last.status === 'VERIFIED', 15000);
+      await wait(4000);
+      say('Secure Drone Identity', 'All checks pass: registered drone, correct key, valid signature, fresh message, not a replay, inside its approved zone.',
+        'Result: VERIFIED. Change one number and the signature fails; resend an old message and it is caught as a replay.');
       await wait(7000);
+
+      // 8. Integrity & Spoofing: the USP (real-time speed so each stage can be read)
+      setView('integrity'); speedTo(1);
+      const cls = () => (sd() && sd().prevClass) || 'NORMAL';
+      step('Integrity & Spoofing: our USP', 'But what if the drone is genuine, with a valid signature, and its GPS is spoofed or someone takes control? Its messages are still perfectly signed.',
+        'So we compare where the drone SAYS it is with where the camera SEES it.');
+      await wait(5000);
+      await until(() => cls() !== 'NORMAL', 40000);
+      say('Integrity & Spoofing: our USP', 'The reported GPS no longer matches the camera position. The graph shows the gap growing past the tolerance line.', 'CAUTION: one mismatch alone never raises the alarm, so no false alarms.');
+      await wait(6000);
+      await until(() => cls() === 'HIGH RISK' || cls() === 'CRITICAL', 30000);
+      say('Integrity & Spoofing: our USP', 'The GPS mismatch repeated 3 beacons in a row.', 'HIGH RISK: possible GPS spoofing.');
+      await wait(6000);
+
+      // 9. Site Digital Twin: claimed vs real position (while the GPS is still being spoofed)
+      setView('twin');
+      step('Site Digital Twin', 'The diamond is where the drone CLAIMS to be (its signed GPS). The drone marker is where the camera really SEES it. The gap is shown in metres.',
+        'Identity verified, flight not trustworthy.');
+      await wait(9000);
+
+      // 10. Potential compromise of an authorised drone
+      await until(() => cls() === 'CRITICAL', 30000);
+      setView('integrity');
+      step('Integrity: potential compromise', 'GPS mismatch, an impossible jump and a replayed message all point the same way. Every reason is listed, with a recommended action for a person.',
+        'CRITICAL: Potential Friendly Drone Compromise.');
+      await wait(12000);
+
+      // 11. Sensor failure
+      setView('twin'); S.attacks.cover = true; S.attacks.power = true; dirty.setup = true;
+      step('Sensor self-check', 'Camera 1 is covered and acoustic node A loses power (simulated). SkyKavach notices each sensor going OFFLINE.',
+        'Two failures within 30 seconds: high-priority alert with buzzer.');
+      await until(() => Object.values(S.health).some(h => h.state === 'ATTACK'), 25000); await wait(6000);
+      Object.keys(S.attacks).forEach(k => { S.attacks[k] = false; }); dirty.setup = true;
+
+      // 12. Closing (the simulation keeps running, so anything you start afterwards is detected live)
+      setView('dashboard'); speedTo(1);
+      step('SkyKavach in one line', 'Is this drone a threat to this site? Is it really who it claims to be? Can we trust where it says it is? SkyKavach answers all three, and a person makes the decision.',
+        'Identity authenticity ≠ flight trustworthiness. SkyKavach checks both.');
+      await wait(12000);
+      cap.innerHTML = '<b>Demo complete</b><span>Detect and track, assess the threat with site context, verify authorisation and identity, check flight integrity, keep tamper-evident evidence, alert in three languages. SkyKavach never jams, spoofs or disables a drone. Next milestone: YOLO + ByteTrack on real video.</span>';
+      await wait(6000);
     } catch (e) { /* stopped */ }
-    finally { cap.hidden = true; demo = null; btn.textContent = '▶ Guided demo'; speedTo(1); asRole(prevRole); }
+    finally {
+      cap.hidden = true; demo = null; btn.textContent = '▶ Guided demo'; speedTo(1); asRole(prevRole);
+      Object.keys(S.attacks).forEach(k => { S.attacks[k] = false; }); dirty.setup = true;
+      S.running = true; $('#playBtn').textContent = '❚❚'; // keep live: new drones and scenarios are detected after the demo
+      if (speaker.mode !== prevVoice) { speaker.mode = prevVoice; const vm = $('#voiceMode'); if (vm) vm.value = prevVoice; updateVoiceChip(); }
+      if (S.sound !== prevSound) setSound(prevSound, true);
+      saveVoiceSettings();
+    }
   }
 
   /* ---------------- wiring ---------------- */
@@ -1317,7 +1425,7 @@
     $('#voiceSel').onchange = e => { speaker.voiceURI = e.target.value; saveVoiceSettings(); testVoice(); };
     $('#testVoiceBtn').onclick = testVoice;
     $('#voiceChip').onclick = () => { $('#settingsMenu').open = true; };
-    try { const v = JSON.parse(localStorage.getItem(VOICE_KEY) || 'null'); if (v) { if (SKVoice.LANGS.includes(v.lang)) setLang(v.lang); if (SKVoice.MODES[v.mode]) speaker.mode = v.mode; speaker.voiceURI = v.voiceURI || ''; $('#voiceMode').value = speaker.mode; } } catch (e) { /* ignore */ }
+    try { const v = JSON.parse(localStorage.getItem(VOICE_KEY) || 'null'); if (v) { if (SKVoice.LANGS.includes(v.lang)) setLang(v.lang); if (SKVoice.MODES[v.mode]) speaker.mode = v.mode; speaker.voiceURI = v.voiceURI || ''; $('#voiceMode').value = speaker.mode; if (v.sound) setSound(true, true); } } catch (e) { /* ignore */ }
     populateVoices(); updateVoiceChip();
     // role switch (demo only)
     $('#loginForm').addEventListener('submit', e => {

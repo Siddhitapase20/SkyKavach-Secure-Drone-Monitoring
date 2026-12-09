@@ -88,7 +88,9 @@
   /** Creates the speaker used by the dashboard. opts.onChange(status) is called whenever the status line changes. */
   V.createSpeaker = function (opts) {
     const sp = { mode: 'off', lang: 'en', voiceURI: '', status: 'Spoken alerts are off.', last: null, clipBase: 'voices', onChange: opts && opts.onChange };
-    let voices = [], clip = null, speakingPriority = 0;
+    let voices = [], clip = null, speakingPriority = 0, queue = [], token = 0;
+    /** One sentence finished (or timed out): play the next queued alert, if any. */
+    const done = t => { if (t !== token) return; speakingPriority = 0; const next = queue.shift(); if (next) sp.speak(next[0], next[1], next[2], true); };
     const hasSynth = typeof window !== 'undefined' && 'speechSynthesis' in window;
     const setStatus = s => { sp.status = s; if (sp.onChange) sp.onChange(s); };
     sp.loadVoices = () => { try { voices = hasSynth ? speechSynthesis.getVoices() || [] : []; } catch (e) { voices = []; } return voices; };
@@ -97,7 +99,9 @@
     const sayWith = (voice, text, prio) => {
       try {
         const u = new SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang; u.rate = 0.95;
-        u.onend = () => { speakingPriority = 0; };
+        const t = ++token;
+        u.onend = () => done(t); u.onerror = () => done(t);
+        setTimeout(() => done(t), 2500 + text.length * 110); // safety net if the browser never reports the end
         speechSynthesis.cancel(); speakingPriority = prio;
         setTimeout(() => { try { speechSynthesis.resume(); speechSynthesis.speak(u); } catch (e) { /* ignore */ } }, 60);
         setStatus(`Speaking ${V.LANG_NAME[sp.lang]} with ${voice.name}.`);
@@ -110,6 +114,8 @@
       sp.last = { lang: sp.lang, text, key, at: Date.now(), how: null };
       if (!force && sp.mode === 'off') { sp.last.how = 'off'; return 'off'; }
       if (speakingPriority > prio) { sp.last.how = 'skipped'; return 'skipped'; } // never cut off a more urgent alert
+      // an equally urgent alert waits for the current sentence instead of cutting it off (at most 3 waiting)
+      if (speakingPriority && speakingPriority === prio && !force) { if (queue.length < 3) queue.push([text, key, prio]); sp.last.how = 'queued'; return 'queued'; }
       if (!voices.length) sp.loadVoices();
       const clips = (typeof window !== 'undefined' && window.SKVOICE_CLIPS) || [];
       const choice = V.choose(voices, sp.lang, sp.voiceURI, !!key && clips.includes(`${sp.lang}/${key}`));
@@ -117,7 +123,7 @@
       if (choice.how === 'voice') { sp.last.voice = choice.voice.name; sayWith(choice.voice, text, prio); return 'voice'; }
       const noVoice = () => {
         if (choice.fallback) { sp.last.how = 'voice'; sp.last.voice = choice.fallback.name; sayWith(choice.fallback, text, prio); return; }
-        sp.last.how = 'none';
+        sp.last.how = 'none'; speakingPriority = 0;
         setStatus(`No ${V.LANG_NAME[sp.lang]} voice in this browser and no recorded clip. Open in Microsoft Edge, or run make_voices.py once to record clips. Alert shown on screen.`);
       };
       if (choice.how === 'clip') {
@@ -125,7 +131,8 @@
           if (clip) clip.pause();
           clip = new Audio(`${sp.clipBase}/${sp.lang}/${key}.mp3`);
           clip.onerror = noVoice;
-          clip.onended = () => { speakingPriority = 0; };
+          const t = ++token;
+          clip.onended = () => done(t);
           speakingPriority = prio;
           clip.play().then(() => setStatus(`Playing recorded ${V.LANG_NAME[sp.lang]} clip.`)).catch(noVoice);
         } catch (e) { noVoice(); }
@@ -133,7 +140,7 @@
       }
       noVoice(); return 'none';
     };
-    sp.stop = () => { try { if (hasSynth) speechSynthesis.cancel(); if (clip) clip.pause(); } catch (e) { /* ignore */ } speakingPriority = 0; };
+    sp.stop = () => { queue = []; token++; try { if (hasSynth) speechSynthesis.cancel(); if (clip) clip.pause(); } catch (e) { /* ignore */ } speakingPriority = 0; };
     return sp;
   };
 

@@ -56,5 +56,30 @@ ok(c.how === 'clip' && c.fallback.voiceURI === 'b', 'a basic voice is the fallba
 ok(V.choose([{ name: 'x', lang: 'en-GB', voiceURI: 'x' }], 'en', '', true).how === 'voice', 'any English voice is fine for English');
 ok(V.voicesFor(voices, 'mr').length === 2 && V.voicesFor(voices, 'm').length === 0, 'voice filter matches the language exactly');
 
-console.log(`${pass} passed, ${fail} failed`);
-process.exit(fail ? 1 : 0);
+// v5.2: speaker queue with a fake browser speech engine (an equally urgent alert must not cut off the current one)
+(async () => {
+  const spoken = [];
+  let current = null;
+  global.SpeechSynthesisUtterance = function (text) { this.text = text; };
+  const synth = { getVoices: () => [{ name: 'Aarohi', lang: 'mr-IN', voiceURI: 'a' }], addEventListener() {}, resume() {},
+    cancel() { if (current) spoken.push({ text: current.text, cut: true }); current = null; },
+    speak(u) { current = u; } };
+  global.window = { speechSynthesis: synth }; global.speechSynthesis = synth;
+  const finish = () => { const u = current; current = null; spoken.push({ text: u.text, cut: false }); u.onend(); };
+  const tick = ms => new Promise(r => setTimeout(r, ms));
+  const sp = V.createSpeaker({}); sp.mode = 'high'; sp.lang = 'mr';
+  sp.speak('compromise', 'sec_COMPROMISE', 2); await tick(80);
+  ok(sp.speak('high alert', 'HIGH_x', 2) === 'queued', 'equally urgent alert is queued while one is speaking');
+  ok(current && current.text === 'compromise', 'the first alert keeps speaking');
+  finish(); await tick(80);
+  ok(current && current.text === 'high alert', 'queued alert plays after the first finishes');
+  finish(); await tick(20);
+  ok(spoken.every(s => !s.cut) && spoken.map(s => s.text).join() === 'compromise,high alert', 'nothing was cut off');
+  sp.speak('medium one', 'MEDIUM_x', 1); await tick(80);
+  ok(sp.speak('urgent', 'sec_SPOOF', 2) === 'voice' && spoken.some(s => s.text === 'medium one' && s.cut), 'a more urgent alert still interrupts a less urgent one');
+  sp.speak('a', 'k', 2); sp.speak('b', 'k', 2); sp.stop(); await tick(80);
+  ok(!current || current.text !== 'b', 'stop clears waiting alerts');
+  delete global.window; delete global.speechSynthesis;
+  console.log(`${pass} passed, ${fail} failed`);
+  process.exit(fail ? 1 : 0);
+})();
